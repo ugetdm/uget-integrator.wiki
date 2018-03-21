@@ -73,3 +73,8 @@ sudo sh install_uget_integrator.sh
 4. Execute `uget-integrator\add_config.bat` to create required configuration files and Registry entries
 
 
+# Install browser add-on
+Install the `uGet Integration` extension.
+- Google Chrome, Chromium and Vivaldi: [Chrome Extension](https://chrome.google.com/webstore/detail/uget-integration/efjgjleilhflffpbnkaofpmdnajdpepi)
+- Opera: [Opera Addon](https://addons.opera.com/en/extensions/details/uget-integration)
+- Mozilla Firefox 56+: [Firefox Addon](https://addons.mozilla.org/en-US/firefox/addon/ugetintegration/)
