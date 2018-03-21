@@ -5,6 +5,10 @@ uGet Integration extension replaces the default download manager with uGet Downl
 If you prefer to download something in browser itslef, you can disable interruption by pressing <kbd>CTRL</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>.
 
 # Download Youtube Videos
+Right-click on a Youtube page and select `uGet Integration` --> `Download media with uGet`
+
+**Disclaimer:**
+uGet respects the YouTube Policies so depending on the individual settings of a video it may not be possible to download video from YouTube. The vast majority of videos will be available for use in uGet. The reason this was done instead of using something youtube-dl is because this method allows uGet for Android to also download YouTube videos as well as not have to worry about the ever changing APIs of YouTube that consistently break alternative methods of downloading.
 
 # Filter URLs
 
