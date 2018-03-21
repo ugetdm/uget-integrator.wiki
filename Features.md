@@ -3,7 +3,8 @@ uGet Integration extension replaces the default download manager with uGet Downl
 ![uGet interrupting download](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/interrupt_downloads.gif)
 
 # Skip uGet
-If you prefer to download something in browser itslef, you can disable interruption by pressing <kbd>CTRL</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>.
+If you prefer to download something in the browser itself, you can disable interruption by pressing <kbd>CTRL</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd> or by disabling the extension using its popup dialog.
+![Pause uGet extension](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/pause_extension.gif)
 
 # Download Youtube Videos
 Right-click on a Youtube page and select `uGet Integration` --> `Download media with uGet`
