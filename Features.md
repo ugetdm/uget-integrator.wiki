@@ -8,6 +8,7 @@ If you prefer to download something in the browser itself, you can disable inter
 
 # Download Youtube Videos
 Right-click on a Youtube page and select `uGet Integration` --> `Download media with uGet`
+![Pause uGet extension](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/download_youtube.gif)
 
 **Disclaimer:**
 uGet respects the YouTube Policies so depending on the individual settings of a video it may not be possible to download video from YouTube. The vast majority of videos will be available for use in uGet. The reason this was done instead of using something youtube-dl is that this method allows uGet for Android to also download YouTube videos as well as not have to worry about the ever-changing APIs of YouTube that consistently breaks alternative methods of downloading.
@@ -22,5 +23,10 @@ Also, you can skip URLs containing a specific keyword:
 ![Skip URLs with keywords](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/skip_keywords.gif)
 
 # Batch Download
+Sometimes, you may need to download more than one files from a web page. uGet handles the batch download and lets you filter URLs based on their host or file type.
+![Pause uGet extension](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/download_all_links.gif)
 
-# Download Flash Videos (Experimental)
+# Download Videos (Experimental)
+Please note that this feature is still under development. Therefore it may not support famous video hosting services.
+To check whether uGet can download media(audio/video) from a page, right click on the page and see whether `Download media with uGet` option is active. If it is active, go ahead and download. If there are more than one media, uGet will treat them as a batch download.
+![Skip filetypes](https://github.com/ugetdm/uget-integrator/raw/document/screenshots/download_video.gif)
